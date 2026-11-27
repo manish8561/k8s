@@ -10,7 +10,7 @@
     ```bash
         minikube service mongo-express-service
     ```
-    
+
 ---
 
 ## kubectl commands:
@@ -59,6 +59,14 @@
 
     kubectl get pod -o wide
     ```
+
+- Namespace
+    ```bash
+    kubectl get namespace
+
+    kubectl create namespace my-namespace
+    ```
+
 
 - debugging log command
     ```bash
