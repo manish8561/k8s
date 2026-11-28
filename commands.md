@@ -11,6 +11,11 @@
         minikube service mongo-express-service
     ```
 
+- minicube command to enable ingress
+    ```bash
+    minikube addons enable ingress
+    ```
+
 ---
 
 ## kubectl commands:
@@ -46,27 +51,36 @@
     kubectl delete nginx-deployment
     ```
 
-- Service 
+- Service:
     ```bash
     kubectl get service
 
     kubectl apply -f nginx-service.yaml
     ```
 
-- Pods
+- Pod:
     ```bash
     kubectl get pod -n <namespace> or withount -n will be default namespace
 
     kubectl get pod -o wide
     ```
 
-- Namespace
+- Namespace:
     ```bash
     kubectl get namespace
 
     kubectl create namespace my-namespace
     ```
+- Ingress:
+    ```bash
+    kubectl get ingress
 
+    kubectl get ingress -n kubernetes-dashboard --watch
+    ```
+    - command to check the defautl backend of the kubernetes-dashboard
+        ```
+        kubectl describe ingress dashboard-ingress -n kubernetes-dashboard
+        ```
 
 - debugging log command
     ```bash
@@ -86,3 +100,14 @@
     ```
 
 ---
+
+# Helm and Helm chart
+Helm is the package manager for kubernetes.
+
+- commands:
+    ```
+    helm install <chartname>
+    helm upgrade <chartname>
+    helm rollback <chartname>
+    helm get <chartname>
+    ```

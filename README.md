@@ -115,3 +115,5 @@ kubectl delete -f mongo-secret.yaml
 - Minikube is for local learning. Production uses managed clusters (EKS, GKE, AKS) or self-managed Kubernetes.
 
 More commands: see [`commands.md`](./commands.md).
+
+Reference Video: https://www.youtube.com/watch?v=X48VuDVv0do
